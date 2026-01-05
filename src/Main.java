@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class Main {
-    public static void main(String[] args){
+    public static void main(String[] args) {
 
         System.out.println("Mi primer programa en Java");
 
@@ -21,7 +21,12 @@ public class Main {
         System.out.println("Ingresar la calificacion del proyecto");
         Double proyecto = teclado.nextDouble();
 
+        //calcular promedio//
+        Double promedio = (tarea + proyecto + evaluacion) / 3;
+        System.out.println("el alumno" +nombre+"tiene un promedio de" +promedio);
     }
+
+
 
 
 
